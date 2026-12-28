@@ -84,6 +84,10 @@ Pushes to the `main` branch trigger a **GitHub Actions** workflow ([`.github/wor
 2. Syncs the `build/` folder to the S3 bucket
 3. Invalidates the CloudFront cache so changes go live immediately
 
+### /runway
+
+The game at `/runway` is deployed by the `shep517/runway-surprise` repo, on every push to its `master` branch, into the `runway/` folder of the same bucket. The site sync excludes that folder so it is not deleted.
+
 ### Required GitHub Secrets
 
 | Secret | Description |
